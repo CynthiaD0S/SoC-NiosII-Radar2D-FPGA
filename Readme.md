@@ -10,7 +10,7 @@ The design integrates custom hardware accelerators (IPs) with an Altera Nios II 
 
 The architecture is modular, separating low-level hardware timing from high-level mapping logic:
 
-- Hardware Layer (/hw)
+Hardware Layer (/hw)
   Nios II Processor: The central controller executing the scanning algorithm.
 
 * Custom Avalon IPs:
@@ -21,7 +21,7 @@ The architecture is modular, separating low-level hardware timing from high-leve
 
 * Platform Designer (Qsys): Used for system integration and bus interconnect generation.
 
-- Software Layer (/software)
+Software Layer (/software)
 
 * Scanning Logic: A C application that sweeps the servo and triggers measurements.
 
