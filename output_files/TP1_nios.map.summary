@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Wed Feb 04 15:43:58 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : TP1_nios
+Top-level Entity Name : DE10_lite_top
+Family : MAX 10
+Total logic elements : 3,294
+    Total combinational functions : 2,859
+    Dedicated logic registers : 1,499
+Total registers : 1499
+Total pins : 101
+Total virtual pins : 0
+Total memory bits : 1,059,840
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0
